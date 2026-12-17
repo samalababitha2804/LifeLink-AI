@@ -120,9 +120,9 @@ LifeLink AI aims to reduce the time required to identify potential blood donors,
 
 Artificial Intelligence and Machine Learning | Healthcare Technology | Predictive Analytics
 
-## Project Type
+## Project LIVE DEMO LINK
 
-Final Year B.Tech Research Project
+https://lifelink-ai-tnpywazjupfpal7btm85wd.streamlit.app/
 
 ---
 
